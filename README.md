@@ -36,3 +36,8 @@ The-Developer-Tech
 Disclaimer
 
 This is an educational networking simulation developed for practical learning and portfolio development.
+
+## Network Topology
+
+![Student Residence Network Topology]
+(topology.png)
