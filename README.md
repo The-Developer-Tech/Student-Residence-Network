@@ -39,5 +39,4 @@ This is an educational networking simulation developed for practical learning an
 
 ## Network Topology
 
-![Student Residence Network Topology]
-(topology.png)
+![Student Residence Network Topology](topology.png)
