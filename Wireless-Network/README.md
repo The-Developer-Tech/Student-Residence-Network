@@ -124,3 +124,7 @@ Conclusion
 This project demonstrates practical networking skills in wireless infrastructure design, VLAN segmentation, switching, routing, DHCP configuration and network troubleshooting.
 
 It provides hands-on experience with enterprise-style network infrastructure concepts using Cisco Packet Tracer.
+
+##New Topology
+
+![Student Residence Network Topology](Topology (2).png)
