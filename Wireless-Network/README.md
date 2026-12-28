@@ -125,6 +125,6 @@ This project demonstrates practical networking skills in wireless infrastructure
 
 It provides hands-on experience with enterprise-style network infrastructure concepts using Cisco Packet Tracer.
 
-##New Topology
+## Network Topology
 
-![Student Residence Network Topology](Topology (2).png)
+![Wireless Network Topology](topology.png)
